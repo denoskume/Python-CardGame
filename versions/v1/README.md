@@ -8,8 +8,8 @@ cd versions/v1/code
 python main.py
 ```
 
-- `code/` — original Python game and media assets
-- `original-code.zip` — archived original Python source
+- `code/` — Python game and media assets
+- [Python source archive](original-code.zip)
 - `docs/figures/` — images and diagrams used in the portfolio
 
 [Project explanation, methods, results and presentation](https://denoskume.github.io/portfolio/#/projects/python-cardgame)
